@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="tr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover,user-scalable=no" />
+    <title>Pulse Arena Mobile</title>
+    <meta name="theme-color" content="#0f172a" />
+    <link rel="manifest" href="manifest.webmanifest" />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="app-shell">
+      <header class="topbar card compact">
+        <h1>Pulse Arena</h1>
+        <div class="wallet">
+          <span>💎 <strong id="gems">0</strong></span>
+          <span>🪙 <strong id="coins">0</strong></span>
+        </div>
+      </header>
+
+      <main class="screen" id="screen-main">
+        <section class="card hero">
+          <h2>Mobil Oyun Modu</h2>
+          <p>Tek elle oynanacak hızlı tur: dokun, skor yap, ödül kazan.</p>
+          <button id="btn-start" type="button" class="btn primary large">Hemen Oyna</button>
+        </section>
+        <section class="card stats">
+          <p>Seviye: <strong id="level">1</strong></p>
+          <p>XP: <strong id="xp">0</strong> / <strong id="xp-next">100</strong></p>
+          <p>En Yüksek Skor: <strong id="best-score">0</strong></p>
+          <p>Seri: <strong id="streak">0</strong></p>
+        </section>
+      </main>
+
+      <main class="screen hidden" id="screen-game">
+        <section class="hud card compact">
+          <p>⏱ <strong id="time">30</strong>s</p>
+          <p>⭐ <strong id="score">0</strong></p>
+          <p>❤️ <strong id="health">3</strong></p>
+        </section>
+        <section id="arena" class="arena card">
+          <button id="target" type="button" class="target" aria-label="hedef"></button>
+        </section>
+        <button id="btn-end" type="button" class="btn danger">Turu Bitir</button>
+      </main>
+
+      <main class="screen hidden" id="screen-missions">
+        <section class="card">
+          <h2>Görevler</h2>
+          <ul id="mission-list"></ul>
+          <button id="btn-claim-all" type="button" class="btn primary">Ödülleri Al</button>
+          <button data-back type="button" class="btn">Geri</button>
+        </section>
+      </main>
+
+      <main class="screen hidden" id="screen-store">
+        <section class="card">
+          <h2>Mağaza</h2>
+          <div class="shop-grid" id="shop-grid"></div>
+          <p class="hint">Premium satın alımı demo. Canlıya almak için backend ödeme doğrulaması gerekli.</p>
+          <button data-back type="button" class="btn">Geri</button>
+        </section>
+      </main>
+
+      <nav class="bottom-nav">
+        <button id="btn-missions" type="button" class="btn">Görevler</button>
+        <button id="btn-store" type="button" class="btn">Mağaza</button>
+      </nav>
+    </div>
+
+    <script src="app.js"></script>
+  </body>
+</html>
